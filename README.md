@@ -1,5 +1,11 @@
 # Morph Lab — Wavetable Morphing & Harmonic Editor
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 A browser-local wavetable design instrument with 64 amplitude/phase partials, periodic spline drawing, Three.js waterfall/surface visualization, and portable exports.
 
 **[Open Morph Lab](https://djshellshoxxx.github.io/Wavetable-Morphing-Harmonic-Editor/)** · **[CDL home](https://djshellshoxxx.github.io/circuitdriftlabs/)**
